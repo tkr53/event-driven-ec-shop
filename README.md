@@ -329,7 +329,7 @@ event-driven-app/
 | **AWS Lambda** | イベント処理（Projector, Notifier） | provided.al2023 |
 | **DynamoDB** | Write DB（イベントストア） | Local / AWS |
 | **PostgreSQL** | Read DB（読み取りモデル） | 16 |
-| **LocalStack** | ローカルAWSエミュレーション | Latest |
+| **LocalStack** | ローカルAWSエミュレーション | 4.9 |
 | **Terraform** | Infrastructure as Code | >= 1.0 |
 | **Docker** | コンテナ化 | - |
 | **OpenTelemetry** | テレメトリ収集 | - |
